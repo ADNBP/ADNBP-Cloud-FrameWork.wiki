@@ -15,15 +15,15 @@ In the server-side you have a **method** to control if the call to the API is co
 If you have `"CloudServiceToken-{X-Cloudservice-Id}"` conf-var created you can use method `$this->checkAPIAuth(&msg)` to control access to your API.
 
 **Example:**
-    <?php
-    $msgerror='';
-    // checkAPIAuth
-    if($this->checkAPIAuth($msgerror)) {
-    //... your code
-    } else {
-    die($msgerror);
-    }
-    ?>
+>     <?php
+>     $msgerror='';
+>     // checkAPIAuth
+>     if($this->checkAPIAuth($msgerror)) {
+>     //... your code
+>     } else {
+>     die($msgerror);
+>     }
+>     ?>
 
 ## The client-side
 * `$this->setConf("CloudServiceId",'{X-Cloudservice-Id}'); // The Id for the Client`

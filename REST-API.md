@@ -8,12 +8,12 @@ The implementation of authorization for CF(REST API) is based on receiving a spe
 * X-Cloudservice-Signature: The signature of the previous data with a pregenerated TOKEN.
 
 ### Example:
-`<?php`
-`$msgerror='';`
-`// checkAPIAuth`
-`if($this->checkAPIAuth($msgerror)) {`
-`//... your code`
-`} else {`
-`die($msgerror);`
-`}`
-`?>`
+`<?php
+$msgerror='';
+// checkAPIAuth
+if($this->checkAPIAuth($msgerror)) {
+//... your code
+} else {
+die($msgerror);
+}
+?>`

@@ -1,5 +1,5 @@
 # Implement your own REST API
-## `<yourdomain>/CloudFrameWorkService/<yourservice>` is the way to extend the REST API in your portal with CF.
+### `<yourdomain>/CloudFrameWorkService/<yourservice>` is the way to extend the REST API in your portal with CF.
 
 # AuthAPIControl
 The implementation of authorization for CF(REST API) is based on receiving a specifc headers:
@@ -12,18 +12,18 @@ In the server-side you have a **method** to control if the call to the API is co
 * `$this->setConf("CloudServiceToken-{X-Cloudservice-Id}",'{TOKEN-GENERATED-FOR-CLIENTSIDE}');`
 
 ### method `$this->checkAPIAuth(&msg)`
-If you have this conf-var created you can use this method to control API access.
+If you have `"CloudServiceToken-{X-Cloudservice-Id}"` conf-var created you can use method `$this->checkAPIAuth(&msg)` to control access to your API.
 
 **Example:**
-> <?php
-> $msgerror='';
-> // checkAPIAuth
-> if($this->checkAPIAuth($msgerror)) {
-> //... your code
-> } else {
-> die($msgerror);
-> }
-> ?>
+    <?php
+    $msgerror='';
+    // checkAPIAuth
+    if($this->checkAPIAuth($msgerror)) {
+    //... your code
+    } else {
+    die($msgerror);
+    }
+    ?>
 
 ## The client-side
 * `$this->setConf("CloudServiceId",'{X-Cloudservice-Id}'); // The Id for the Client`

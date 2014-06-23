@@ -6,6 +6,9 @@ The implementation of authorization for CF(REST API) is based on receiving a spe
 * X-Cloudservice-Id: ID created in your API implmentation
 * X-Cloudservice-Date: time() of the call
 * X-Cloudservice-Signature: The signature of the previous data with a pregenerated TOKEN.
+The server-side will assure that the 'Id' exist, the 'Date' is not far that '60 seconds' and the information is signed with 'TOKEN' only known by Client and Server side. It uses:
+* `strtoupper(sha1($id.$date.$token));`
+
 
 ## The server-side
 In the server-side you have a **method** to control if the call to the API is correctly authenticated: `$this->checkAPIAuth(&$msgerror)`. This method uses the following **config-vars**:

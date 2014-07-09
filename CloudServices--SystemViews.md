@@ -14,3 +14,4 @@ In this box we will write in each line the name of the field that we want to be 
 * `autoselect,required`: the autoselect always will have a value
 * `currency`: the output is formatted as number with 2 decimals
 * `sumresult`: the column is summed (or the group)
+* `order`: the result is ordered by this field

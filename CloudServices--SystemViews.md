@@ -10,7 +10,7 @@ To create a View you will have the following fields:
 
 ### SystemView_Filters
 In this box we will write in each line the name of the field that we want to be a filter with the format: `field_name=option1[,option2[,..]]`. The options are:
-* autoselect: it will calculate the different values in a simple select
-* autoselect,required: the autoselect always will have a value
-* currency: the output is formatted as number with 2 decimals
-* sumresult: the column is summed (or the group)
+* `autoselect`: it will calculate the different values in a simple select
+* `autoselect,required`: the autoselect always will have a value
+* `currency`: the output is formatted as number with 2 decimals
+* `sumresult`: the column is summed (or the group)

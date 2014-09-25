@@ -11,7 +11,7 @@ To create a View you will have the following fields:
 * **Object Group**: Assign the object into a group 
 * **Put Under**: Assign the object under other to create 2 levels. 
  
-# Fisal Fields
+# Fisical Fields
 DirectoryObject_Id,
 DirectoryObject_LangEN,
 DirectoryObject_ListFields,

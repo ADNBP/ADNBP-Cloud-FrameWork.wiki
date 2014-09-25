@@ -1,4 +1,4 @@
-# SystemVObjects: 
+# DirectoryObjects: 
 http://cloud.adnbp.com/CloudFrameWorkService/DirectoryObjects
 
 This Service allows to create Objects from the local data model a CF remote interface.

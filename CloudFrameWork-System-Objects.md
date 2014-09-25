@@ -11,8 +11,14 @@ To create a View you will have the following fields:
 * **Object Group**: Assign the object into a group 
 * **Put Under**: Assign the object under other to create 2 levels. 
  
-* Others
-* **SystemView_Filters**: Wich fields will be have filters
+# Fisal Fields
+DirectoryObject_Id,
+DirectoryObject_LangEN,
+DirectoryObject_ListFields,
+DirectoryObject_EditFields,
+DirectoryObject_Params,
+DirectoryObject_DirectoryObjectsGroup_Id,
+DirectoryObject_DirectoryObject_Id
 
 ### SystemView_Filters
 In this box we will write in each line the name of the field that we want to be a filter with the format: `field_name=option1[,option2[,..]]`. The options are:

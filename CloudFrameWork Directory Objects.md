@@ -22,6 +22,7 @@ DirectoryObject_DirectoryObject_Id
 
 ### DirectoryObject_Params
 In this box we will write in each line the name of the field that we want to be a filter with the format: `field_name=option1[,option2[,..]]`. The options are:
+* `label[{text}]`: Assign a label to field
 * `autoselect`: it will calculate the different values in a simple select
 * `autoselect,required`: the autoselect always will have a value
 * `autoselect, selectDynamic`: the autoselect always dynamic search and allows to add new values

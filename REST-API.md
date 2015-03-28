@@ -1,5 +1,5 @@
 # Implement your own REST API
-### `<yourdomain>/CloudFrameWorkService/<yourservice>` is the way to extend the REST API in your portal with CF.
+### `<yourdomain>/api/<yourservice>` is the way to extend the REST API in your portal with CF.
 
 # AuthAPIControl
 The implementation of authorization for CF(REST API) is based on receiving a specifc headers:

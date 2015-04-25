@@ -11,5 +11,15 @@ The behaviour of the system can be configured with a specific set of config vars
 CloudFrameWork can use multilingual content-managment info using: `$this->t({Cat},{Key});`. The info has to be stored in files with the format: {Cat}_{lang}.json. By default the system is going to look into 
 **{path_to_webapp}/localize** directory.
 
-To activate this properties you can use:
+To change the path where to locate the files you can set:
 * $this->setConf("LocalizePath",{path}); // {path} can be a bucket: 'gs://{bucket}/{dir}[/..]'
+
+### External content management from cloud.adnbp.com
+You can use the services from Cloud Services indicating that the contents will come from a external service avoiding to change manually and deploy your solution each time. It requires that you configure 'LocalizePath' as a bucket.
+The external service requires also an CloudServiceKey provided by ADNBP.
+To activate this:
+
+> $this->setConf('CloudServiceDictionary',true);
+  $this->setConf('CloudServiceKey','KEY_PROVIDED_BY_CLOUD_SERVICES');
+  $this->setConf("LocalizePath",'gs://{bucket}/{path}');
+

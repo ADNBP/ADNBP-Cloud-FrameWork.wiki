@@ -19,7 +19,6 @@ You can use the services from Cloud Services indicating that the contents will c
 The external service requires also an CloudServiceKey provided by ADNBP.
 To activate this:
 
-> 
  `$this->setConf('CloudServiceDictionary',true);
   $this->setConf('CloudServiceKey','KEY_PROVIDED_BY_CLOUD_SERVICES');
   $this->setConf("LocalizePath",'gs://{bucket}/{path}');`

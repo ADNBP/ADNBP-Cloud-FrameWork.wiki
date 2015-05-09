@@ -14,7 +14,6 @@ To define the connections properties of CloudSQL you can:
 >
     // Database configuration
     // https://console.developers.google.com/project/{project-id}/sql/instances/{database-id}/overview
-
     $this->setConf("dbUser",'{your user of connection}');
     $this->setConf("dbPassword",'{your password}');
     $this->setConf("dbName",'{your database}');

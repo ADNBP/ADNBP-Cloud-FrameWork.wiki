@@ -1,13 +1,5 @@
 ## CloudSQL to connect with mysql databases
 To start follow the basic code:
->
-    $this->loadClass("db/CloudSQL");
-    $db = new CloudSQL();
-    if($db->connect()) {
-        // .. Your code
-    } else {
-       echo $db->getError();
-    } 
 
 ## config/config.php
 To define the connection properties with the database use the following config-vars:
@@ -24,3 +16,15 @@ To define the connection properties with the database use the following config-v
         // Connection by Socket. Google CloudSQL only admits sockets
         $this->setConf("dbSocket","/cloudsql/{project-id}:{database-id}"); // sockets in GoogleCloud
     }
+## php code:
+
+>
+    $this->loadClass("db/CloudSQL");
+    $db = new CloudSQL();
+    if($db->connect()) {
+        // .. Your code
+    } else {
+       echo $db->getError();
+    } 
+
+

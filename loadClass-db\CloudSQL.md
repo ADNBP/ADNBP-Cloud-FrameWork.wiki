@@ -1,5 +1,4 @@
 ## CloudSQL to connect with mysql databases
-To start follow the basic code:
 
 ## config/config.php
 To define the connection properties with the database use the following config-vars:

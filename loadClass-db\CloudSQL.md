@@ -10,7 +10,7 @@ To start follow the basic code:
     } 
 
 ## config/config.php
-To define the connections properties of CloudSQL you can:
+To define the connection properties with the database use the following config-vars:
 >
     // Database configuration
     // https://console.developers.google.com/project/{project-id}/sql/instances/{database-id}/overview

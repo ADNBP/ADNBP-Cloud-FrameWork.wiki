@@ -27,3 +27,11 @@ To define the connection properties with the database use the following config-v
     } 
 
 
+## Row limits and pagination
+When you run a query you can establish the rows limit returned (default:10.000) and to specify the page you want to receive (0 by default). Lets see some code examples:
+
+>`
+    $db->setLimit({int}); // says max num rows in a query
+    $tot = $db->getLimit({int}); // says max num rows in a query
+
+`

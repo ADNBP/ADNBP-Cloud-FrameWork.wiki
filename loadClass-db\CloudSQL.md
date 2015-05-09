@@ -17,7 +17,6 @@ To define the connections properties of CloudSQL you can:
     $this->setConf("dbUser",'{your user of connection}');
     $this->setConf("dbPassword",'{your password}');
     $this->setConf("dbName",'{your database}');
-    
     if($this->is('development')) {
         // Connection by IP. Could be local or you can activate an external IP in Google Cloud SQL
         $this->setConf("dbServer",'{IP}');

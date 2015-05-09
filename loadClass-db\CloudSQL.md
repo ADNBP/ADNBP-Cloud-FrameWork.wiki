@@ -8,3 +8,21 @@ To start follow the basic code:
     } else {
        echo $db->getError();
     } 
+
+## config/config.php
+To define the connections properties of CloudSQL you can:
+>
+    // Database configuration
+    // https://console.developers.google.com/project/{project-id}/sql/instances/{database-id}/overview
+
+    $this->setConf("dbUser",'{your user of connection}');
+    $this->setConf("dbPassword",'{your password}');
+    $this->setConf("dbName",'{your database}');
+    
+    if($this->is('development')) {
+        // Connection by IP. Could be local or you can activate an external IP in Google Cloud SQL
+        $this->setConf("dbServer",'{IP}');
+    } else {
+        // Connection by Socket. Google CloudSQL only admits sockets
+        $this->setConf("dbSocket","/cloudsql/{project-id}:{database-id}"); // sockets in GoogleCloud
+    }

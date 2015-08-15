@@ -9,5 +9,4 @@ To increase the performance you can cache Objects and Data
     $this -> setCache("{unique-id}",$dataObject);
 
 ## getCache
-
-   $dataObject = $this -> getCache("{unique-id}");
+    $dataObject = $this -> getCache("{unique-id}");

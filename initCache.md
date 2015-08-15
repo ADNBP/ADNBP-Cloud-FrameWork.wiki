@@ -4,6 +4,10 @@ To increase the performance you can cache Objects and Data
 
     $this -> initCache();
 
-## saveCache
+## setCache
+    $dataObject = ... whatever;
+    $this -> setCache("{unique-id}",$dataObject);
 
-    $this -> setCache("{unique-id}",{object-or-data});
+## getCache
+
+   $dataObject = $this -> getCache("{unique-id}");

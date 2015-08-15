@@ -5,6 +5,7 @@ This class has been create to facilitate the creation of reporting using the int
     $report = new CloudServiceReporting();
 ## Heading report
 The following examples assumes the previous creation of arrays with info.
+
     $info = '{
         "title":"Dashboard"
         ,"subtitle":"Users"

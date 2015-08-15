@@ -4,6 +4,7 @@ This class has been create to facilitate the creation of reporting using the int
     $this->loadClass('reporting/CloudServiceReporting');
     $report = new CloudServiceReporting();
 ## Heading report
+The following examples assumes the previous creation of arrays with info.
     $info = '{
         "title":"Dashboard"
         ,"subtitle":"Users"
@@ -13,8 +14,15 @@ This class has been create to facilitate the creation of reporting using the int
                 ,"color":"blue"
                 ,"ico":""
                 ,"data":""}
-            ,{"title":"ACCESS Last week","subtitle":'.count($accessData['week']['users']).',"color":"purple","ico":"arrow-circle-up","data":"'.implode(",",$accessData['week']['days']).'"}
-            ,{"title":"ACCESS Last Month","subtitle":'.count($accessData['month']['users']).',"color":"greenDark","ico":"shopping-cart","data":"'.implode(",",$accessData['month']['weeks']).'"}
+            ,{"title":"ACCESS Last week"
+                ,"subtitle":'.count($accessData['week']['users']).'
+                ,"color":"purple"
+                ,"ico":"arrow-circle-up"
+                ,"data":"'.implode(",",$accessData['week']['days']).'"}
+            ,{"title":"ACCESS Last Month","subtitle":'.count($accessData['month']['users']).'
+                ,"color":"greenDark"
+                ,"ico":"shopping-cart"
+                ,"data":"'.implode(",",$accessData['month']['weeks']).'"}
             ,{"title":"ERRORS Last Month","subtitle":'.count($accessData['error']['users']).',"color":"red","ico":"shopping-cart","data":"'.implode(",",$accessData['error']['weeks']).'"}
         ]
     }

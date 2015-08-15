@@ -21,7 +21,7 @@ This class has been create to facilitate the creation of reporting using the int
     ';
     $report->add('header',$info);
 ![Header Output](https://storage.googleapis.com/adnbp-public/images/github/CloudServiceReporting_Header.png?new)
-* "ico":"{ico}" come from [http://fortawesome.github.io/Font-Awesome/icons/#new](ont-Awesome)
+* "ico":"{ico}" come from [Font Awesome](http://fortawesome.github.io/Font-Awesome/icons/#new)
 
 ## Showing the report
     $output = $report->output();

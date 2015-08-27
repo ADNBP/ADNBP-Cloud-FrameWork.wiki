@@ -23,8 +23,8 @@ To change the path where to locate the files you can set:
 You can use the services from Cloud Services indicating that the contents will come from a external service avoiding to change manually and deploy your solution each time. It requires that you configure 'LocalizePath' as a bucket.
 The external service requires also an CloudServiceKey provided by ADNBP.
 To activate this:
-
- `$this->setConf('CloudServiceDictionary',true);
-  $this->setConf('CloudServiceKey','KEY_PROVIDED_BY_CLOUD_SERVICES');
-  $this->setConf("LocalizePath",'gs://{bucket}/{path}');`
+    
+    $this->setConf('CloudServiceDictionary',true);
+    $this->setConf('CloudServiceKey','KEY_PROVIDED_BY_CLOUD_SERVICES');
+    $this->setConf("LocalizePath",'gs://{bucket}/{path}');`
 

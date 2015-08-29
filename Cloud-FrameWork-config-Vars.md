@@ -1,13 +1,12 @@
 You can see many default config vars in [ADNBP/config.php](https://github.com/ADNBP/ADNBP-Cloud-FrameWork/blob/master/ADNBP/config.php). You can rewrite the values in your own 'CloudApp' under the directory {webapp}/config/config.php
 
+# config/config.php 
+
 ### System vars (array)$this->system
 * `$this->system['stream_context_default']`: it defines the default context for getCloudServiceResponse call (it uses file_get_content). It has been optimised for GAE. 
 
 ### Config var (method)$this->setConf({var},{value});
-* ff
 
-
-# config/config.php 
 The behaviour of the system can be configured with a specific set of config vars. The syntax is: 
 `$this->setConf({key},(multi-type){content});`. Lets explore the main config vars:
 
@@ -36,4 +35,3 @@ To activate this:
     $this->setConf('CloudServiceDictionary',true);
     $this->setConf('CloudServiceKey','KEY_PROVIDED_BY_CLOUD_SERVICES');
     $this->setConf("LocalizePath",'gs://{bucket}/{path}');`
-

@@ -28,8 +28,8 @@ To change the path where to locate the files you can set:
 * $this->setConf("LocalizePath",{path}); // {path} can be a bucket: 'gs://{bucket}/{dir}[/..]'
 
 > With this property activated you can use: 
-* `$this->t('{cat1}',{key1}); `
-* `$this->t('{cat1}',{key1},true); `
+* `echo $this->t('{cat1}',{key1}); // it does a htmlentities of the content`
+* `echo $this->t('{cat1}',{key1},true); // it shows the content in raw format`
 
 It will try to find a content json in $this->getConf("LocalizePath") ./{lang}_{cat1}.json
 

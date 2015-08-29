@@ -2,15 +2,15 @@ You can see many default config vars in [ADNBP/config.php](https://github.com/AD
 
 # config/config.php 
 
-### System vars (array)$this->system
+## System vars (array)$this->system
 * `$this->system['stream_context_default']`: it defines the default context for getCloudServiceResponse call (it uses file_get_content). It has been optimised for GAE. 
 
-### Config var (method)$this->setConf({var},{value});
+## Config var (method)$this->setConf({var},{value});
 
-The behaviour of the system can be configured with a specific set of config vars. The syntax is: 
+The behaviour of the framwork can be configured with a specific set of config vars. The syntax is: 
 `$this->setConf({key},(multi-type){content});`. Lets explore the main config vars:
 
-## Cache
+### Cache
 * $this->setConf("activeCache",[true,default=false]); // Active the cache by default.
 
 > With this property activated you can use: 
@@ -20,7 +20,7 @@ The behaviour of the system can be configured with a specific set of config vars
 
 Also you can active manually using `$this->initCache([namespace]);`
 
-## Content management and Dictionaries
+### Content management and Dictionaries
 CloudFrameWork can use multilingual content-managment info using: `$this->t({Cat},{Key});`. The info has to be stored in files with the format: {Cat}_{lang}.json. By default the system is going to look into 
 **{path_to_webapp}/localize** directory.
 

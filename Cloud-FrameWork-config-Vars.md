@@ -26,6 +26,11 @@ CloudFrameWork can use multilingual content-managment info using: `$this->t({Cat
 
 To change the path where to locate the files you can set:
 * $this->setConf("LocalizePath",{path}); // {path} can be a bucket: 'gs://{bucket}/{dir}[/..]'
+> With this property activated you can use: 
+* `$this->t('{cat1}',{key1}); `
+* `$this->t('{cat1}',{key1},true); `
+
+It will try to find a content json in $this->getConf("LocalizePath") ./{lang}_{cat1}.json
 
 ### External content management from cloud.adnbp.com
 You can use the services from Cloud Services indicating that the contents will come from a external service avoiding to change manually and deploy your solution each time. It requires that you configure 'LocalizePath' as a bucket.

@@ -26,6 +26,11 @@ To define the connection properties with the database use the following config-v
        echo $db->getError();
     } 
 
+## Get simple query
+To run a query use `$db->getDataFromQuery({query ... %s..},[(array){values}]);` where the %s will be replaced securely by the values in the array (number of values has to match with number of %s in the query).
+
+>
+    $db->getDataFromQuery("SELECT * FROM Users WHERE ID=%s",array(2));
 
 ## Row limits and pagination
 When you run a query you can establish the rows limit returned (default:10.000) and to specify the page you want to receive (0 by default). Lets see some code examples:

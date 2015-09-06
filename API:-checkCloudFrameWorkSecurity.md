@@ -5,4 +5,4 @@ The format of this header will be: `{id}__{timezone}__{microtime}__{hash}` where
 
 In Cloud Framework to configure this security follow the next steps:
 
-## 1. Add `$this->setConf('CLOUDFRAMEWORK-ID-bloombees',array('secret'=>{secret-key}[,..more info]));`
+## 1. Add `$this->setConf('CLOUDFRAMEWORK-ID-{id}'...`

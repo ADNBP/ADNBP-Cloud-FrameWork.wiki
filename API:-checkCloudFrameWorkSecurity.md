@@ -25,7 +25,6 @@ With the following simple code you can control the access to your API:
     if($api->checkCloudFrameWorkSecurity(600)) {
         $info = $api->getCloudFrameWorkSecurityInfo(); // if checkCloudFrameWorkSecurity has been passed we can get the array stored in getConf('CLOUDFRAMEWORK-ID-'.$id);
     }
-    
     if(!$api->error) {
     .....
     }

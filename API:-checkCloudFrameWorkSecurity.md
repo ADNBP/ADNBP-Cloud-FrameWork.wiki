@@ -8,7 +8,7 @@ In Cloud Framework to configure this security follow the next steps:
 ## 1. Add `$this->setConf('CLOUDFRAMEWORK-ID-{id}'...`
 Normally under config/config.php you can add as many as configurations you need with the format:
 
->'
+>
       $this->setConf('CLOUDFRAMEWORK-ID-{id}',
             array(
             'secret'=>'{secret-key}'

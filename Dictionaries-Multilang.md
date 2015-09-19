@@ -1,5 +1,5 @@
 # Managing multilang-contents
-CloudFrameWork.io offers and very easy way to manage contents multi-language using the method: 
+CloudFrameWork.io offers a very easy way to manage contents multi-language using the method: 
 `$this->t('{cat}','{key}',$raw=false,$lang='');`
 
 It will try to return a key from and array previously read from a .json file with the format: **{lang}_{cat}.json** which contains a {key}.

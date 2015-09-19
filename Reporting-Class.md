@@ -17,20 +17,20 @@ With this structure in the logic you will be able to create very fast powerful r
             ,"subtitle":"ERP/CRM/HR Dashboard"
             ,"sparks":[
                 {"title":"Int. Users"
-                    ,"subtitle":"'.$report->queryData('totUsers','tot').'"
+                    ,"subtitle":"30"
                     ,"color":"blue"
                     ,"ico":"user"
-                    ,"data":"12"}
+                    ,"data":"3,4,10,3,20"}
                 ,{"title":"ACTIVE Leads"
-                    ,"subtitle":"'.$report->queryData('WebLeads','tot').'"
+                    ,"subtitle":"40"
                     ,"color":"purple"
                     ,"ico":"user"
-                    ,"data":"25"}
+                    ,"data":"25,14,1"}
                 ,{"title":"Checkouts"
-                    ,"subtitle":"'.$report->queryData('ActiveCheckouts','active').'/'.$report->queryData('ActiveCheckouts','tot').'"
+                    ,"subtitle":"25 / 50"
                     ,"color":"purple"
                     ,"ico":"shopping-cart"
-                    ,"data":"25"}
+                    ,"data":"10,10,2,28"}
             ]
         }
         ';

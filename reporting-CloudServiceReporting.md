@@ -31,3 +31,6 @@ The following $types of reports and widgets are supported:
 * barcode
 * tree
 * dygraph
+
+## header
+![Header](http://drive.google.com/uc?export=view&id=0B5Hz2q4YesjSTUdVT2dXNjNNYWs)

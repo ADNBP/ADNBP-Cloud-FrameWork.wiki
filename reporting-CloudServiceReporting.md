@@ -17,3 +17,17 @@ $this -> setConf("templateVarContent", "output");
 $output = $report -> output();
 if($report->error) $this->addError($report->errorMsg);
 ```
+
+## Type of reports:
+This class has implemented the method: `$report -> add(string $type[,mixed $param1 [,mixed $params2[,..]]]);`
+The following $types of reports and widgets are supported:
+* header
+* row
+* col
+* container
+* simpletable
+* table
+* buttoninfo
+* barcode
+* tree
+* dygraph

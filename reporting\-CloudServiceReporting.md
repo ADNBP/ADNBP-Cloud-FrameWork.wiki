@@ -1,6 +1,7 @@
 <a name="Up"></a>
 # Cloud Service Reporting
-This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples.
+This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples. Also is interesting to know data all $data paramaters can be passed using a json structure or a php structure.
+
 - [x] [Basic Coding](#Basic)
 - [x] [Types of Report](#Types)
 - [x] [Type header](#Header)
@@ -53,7 +54,7 @@ The following $types of reports and widgets are supported:
 ## header
 ![Header](http://drive.google.com/uc?export=view&id=0B5Hz2q4YesjSTUdVT2dXNjNNYWs)
 ```php
-$json = '{
+$data = '{
             "title":"MY TITLE"
             ,"subtitle":"MY SUBTITLE"
             ,"sparks":[
@@ -72,6 +73,11 @@ $json = '{
                 ,...
             ]
          }';
+/* Also you could use a php array like:
+$data = array('title'=>'MY TITLE'
+       ,'subtitle'=>'MY SUBTITLE'
+       ,'sparks'=>array(array('title'=>Spark1 Title,..),array('title'=>Spark2 Title,..)));
+*/
 $report ->add('header',$json);
 ```
 * {color code} cab be: blue, green, etc.. // Pending to link with examples.
@@ -80,7 +86,7 @@ $report ->add('header',$json);
 [Up](#Up)
 <a name="RowsCols"></a>
 ## rows and cols
-You can organize the page in a grid defined by rows and cols to put inside other elements. There is 2 methods:
+You can organize the page in a grid defined by rows and cols to put inside other elements. There are 2 methods:
 * $report->add('row');
 * $report->add('col',int $cols); // normally $cols has to be 1 (full page) to 12 (1/12 of page)
 

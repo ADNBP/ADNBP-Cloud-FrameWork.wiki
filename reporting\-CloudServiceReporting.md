@@ -1,7 +1,7 @@
 # Cloud Service Reporting
 This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples.
-- [x] Basic Coding
-- [x] Types of Report
+- [x] [Basic Coding](#Basic)
+- [x] [Types of Report](#Types)
 - [x] Type header
 - [x] Types row and col
 - [ ] Type container
@@ -12,6 +12,7 @@ This class has been created to facilitate data explorer and to make easy the rep
 - [ ] Type tree
 - [ ] Type dygraph
 
+<a name="Basic"></a>
 ## Basic Coding:
 It only requires a logic file with the following structure:
 ```php
@@ -28,7 +29,7 @@ $this -> setConf("templateVarContent", "output");
 $output = $report -> output();
 if($report->error) $this->addError($report->errorMsg);
 ```
-
+<a name="types"></a>
 ## Type of reports:
 This class has implemented the method: `$report -> add(string $type[,mixed $param1 [,mixed $params2[,..]]]);`
 The following $types of reports and widgets are supported:

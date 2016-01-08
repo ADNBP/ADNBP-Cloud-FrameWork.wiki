@@ -1,9 +1,20 @@
 # Cloud Service Reporting
-This class has been created to facilitate data explorer and make easy the report creation.
+This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples.
+- [x] Basic Coding
+- [x] Types of Report
+- [x] Type header
+- [x] Types row and col
+- [ ] Type container
+- [ ] Type simpletable
+- [ ] Type table
+- [ ] Type buttoninfo
+- [ ] Type barcode
+- [ ] Type tree
+- [ ] Type dygraph
 
-## Coding:
+## Basic Coding:
 It only requires a logic file with the following structure:
-```
+```php
 // Class loading and object creation
 $this -> loadClass('reporting/CloudServiceReporting');
 $report = new CloudServiceReporting();
@@ -56,5 +67,23 @@ $json = '{
          }';
 $report ->add('header',$json);
 ```
-* {color code} cab be: blue, green, etc.. check in
+* {color code} cab be: blue, green, etc.. // Pending to link with examples.
 * {widget name} can be: user, bluetooth, etc.. check in [fontawsome](https://fortawesome.github.io/Font-Awesome/icons/)
+
+## rows and cols
+You can organize the page in a grid defined by rows and cols to put inside other elements. There is 2 methods:
+* $report->add('row');
+* $report->add('col',int $cols); // normally $cols has to be 1 (full page) to 12 (1/12 of page)
+
+_You can not nest rows and cols inside a col, so if you add a row after a col, this last one will be previously closed_
+
+```
+$report->add('row');
+$report->add('col', 12); // full page
+// Write here report content ...
+$report->add('row');
+$report->add('col', 6); // Half page
+// Write here report content ...
+$report->add('col', 6); // Half page
+// Write here report content ...
+```

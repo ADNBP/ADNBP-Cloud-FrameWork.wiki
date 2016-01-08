@@ -86,7 +86,7 @@ $report ->add('header',$json);
 [Up](#Up)
 <a name="RowsCols"></a>
 ## rows and cols
-You can organize the page in a grid defined by rows and cols to put inside other elements. There are 2 methods:
+You can organize the page in a grid defined by rows and cols to put inside other elements. User de following types:
 * $report->add('row');
 * $report->add('col',int $cols); // normally $cols has to be 1 (full page) to 12 (1/12 of page)
 

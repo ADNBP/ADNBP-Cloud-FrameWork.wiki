@@ -34,3 +34,27 @@ The following $types of reports and widgets are supported:
 
 ## header
 ![Header](http://drive.google.com/uc?export=view&id=0B5Hz2q4YesjSTUdVT2dXNjNNYWs)
+```
+$json = '{
+            "title":"MY TITLE"
+            ,"subtitle":"MY SUBTITLE"
+            ,"sparks":[
+                {"title":"Spark1 Title"
+                 ,"subtitle":"Spark1 subtible €"
+                 ,"color":"{color code}"
+                 ,"ico":"{widget name}"
+                 ,"data":"1,2,3,4,5"
+                 }
+                ,{"title":"Spark1 Title"
+                 ,"subtitle":"Spark2 subtible €"
+                 ,"color":"{color code}"
+                 ,"ico":"{widget name}"
+                 ,"data":"1,2,3,4,5"
+                 }
+                ,...
+            ]
+         }';
+$report ->add('header',$json);
+```
+* {color code} cab be: blue, green, etc.. check in
+* {widget name} can be: user, bluetooth, etc.. check in [fontawsome](https://fortawesome.github.io/Font-Awesome/icons/)

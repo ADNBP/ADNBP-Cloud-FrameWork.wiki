@@ -1,9 +1,10 @@
+<a name="Up"></a>
 # Cloud Service Reporting
 This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples.
 - [x] [Basic Coding](#Basic)
 - [x] [Types of Report](#Types)
-- [x] Type header
-- [x] Types row and col
+- [x] [Type header](#Header)
+- [x] [Types row and col](#RowsCols)
 - [ ] Type container
 - [ ] Type simpletable
 - [ ] Type table
@@ -12,6 +13,7 @@ This class has been created to facilitate data explorer and to make easy the rep
 - [ ] Type tree
 - [ ] Type dygraph
 
+[Up](#Up)
 <a name="Basic"></a>
 ## Basic Coding:
 It only requires a logic file with the following structure:
@@ -29,7 +31,9 @@ $this -> setConf("templateVarContent", "output");
 $output = $report -> output();
 if($report->error) $this->addError($report->errorMsg);
 ```
-<a name="types"></a>
+
+[Up](#Up)
+<a name="Types"></a>
 ## Type of reports:
 This class has implemented the method: `$report -> add(string $type[,mixed $param1 [,mixed $params2[,..]]]);`
 The following $types of reports and widgets are supported:
@@ -44,9 +48,11 @@ The following $types of reports and widgets are supported:
 * tree
 * dygraph
 
+[Up](#Up)
+<a name="Header"></a>
 ## header
 ![Header](http://drive.google.com/uc?export=view&id=0B5Hz2q4YesjSTUdVT2dXNjNNYWs)
-```
+```php
 $json = '{
             "title":"MY TITLE"
             ,"subtitle":"MY SUBTITLE"
@@ -71,6 +77,8 @@ $report ->add('header',$json);
 * {color code} cab be: blue, green, etc.. // Pending to link with examples.
 * {widget name} can be: user, bluetooth, etc.. check in [fontawsome](https://fortawesome.github.io/Font-Awesome/icons/)
 
+[Up](#Up)
+<a name="RowsCols"></a>
 ## rows and cols
 You can organize the page in a grid defined by rows and cols to put inside other elements. There is 2 methods:
 * $report->add('row');
@@ -78,7 +86,7 @@ You can organize the page in a grid defined by rows and cols to put inside other
 
 _You can not nest rows and cols inside a col, so if you add a row after a col, this last one will be previously closed_
 
-```
+```php
 $report->add('row');
 $report->add('col', 12); // full page
 // Write here report content ...
@@ -88,3 +96,5 @@ $report->add('col', 6); // Half page
 $report->add('col', 6); // Half page
 // Write here report content ...
 ```
+
+[Up](#Up)

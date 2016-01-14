@@ -44,7 +44,7 @@ $report->query((string)'{name of the data}',(string)'{query}',(array){substituti
 ```
 example:
 ```
-$report->query('invoices'
+$report->query('cube1'
     ,'*
     from  YourTable where YourField1  = "%s" and year(YourField2)  = %s 
     order by YourField1 DESC',array("value1",number2)));

@@ -40,7 +40,7 @@ if($report->error) $this->addError($report->errorMsg);
 Assuming you have configured the platform correctly to connect a mysql server data base you can prepare cubes of data preparing some queries:
 ```
 // in the Query don't user SELECT.. start for the fields. To substitute fields user %s in {query}
-$report->query((string)'{name of the data}',(string)'{query}',(array){substitution values});
+$report->query((string){cube_name},(string){query},(array){substitution values});
 ```
 example:
 ```
@@ -49,7 +49,15 @@ $report->query('cube1'
     from  YourTable where YourField1  = "%s" and year(YourField2)  = %s 
     order by YourField1 DESC',array("value1",number2)));
 ```
- 
+Once you have a cube, you can explore info and get results through the following methods:
+
+[Up](#Up)
+
+ ### Getting data out: queryDataGroup;
+```
+$report->queryDataGroup((string){cubename},(array){fields},(multitype){rows_group_fields},(multitype){cols_group_fields}[,(array){condition});
+```
+
 [Up](#Up)
 <a name="Types"></a>
 ## Type of reports:

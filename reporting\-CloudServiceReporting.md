@@ -3,6 +3,7 @@
 This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples. Also is interesting to know data all $data paramaters can be passed using a json structure or a php structure.
 
 - [x] [Basic Coding](#Basic)
+- [x] [Reading data](#Reading)
 - [x] [Types of Report](#Types)
 - [x] [Type header](#Header)
 - [x] [Types row and col](#RowsCols)
@@ -33,6 +34,22 @@ $output = $report -> output();
 if($report->error) $this->addError($report->errorMsg);
 ```
 
+[Up](#Up)
+<a name="Reading"></a>
+## Reading data:
+Assuming you have configured the platform correctly to connect a mysql server data base you can prepare cubes of data preparing some queries:
+```
+// in the Query don't user SELECT.. start for the fields. To substitute fields user %s in {query}
+$report->query((string)'{name of the data}',(string)'{query}',(array){substitution values});
+```
+example:
+```
+$report->query('invoices'
+    ,'*
+    from  YourTable where YourField1  = "%s" and year(YourField2)  = %s 
+    order by YourField1 DESC',array("value1",number2)));
+```
+ 
 [Up](#Up)
 <a name="Types"></a>
 ## Type of reports:

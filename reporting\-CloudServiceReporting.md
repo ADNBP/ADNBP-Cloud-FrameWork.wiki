@@ -3,7 +3,8 @@
 This class has been created to facilitate data explorer and to make easy the report creation. Here you will find the global documentation of the class with examples. Also is interesting to know data all $data paramaters can be passed using a json structure or a php structure.
 
 - [x] [Basic Coding](#Basic)
-- [x] [Reading data](#Reading)
+- [x] [Creating a Cube from SQL](#createCubeFromQuery)
+- [x] [Getting data from Cube](#getCube)
 - [x] [Types of Report](#Types)
 - [x] [Type header](#Header)
 - [x] [Types row and col](#RowsCols)
@@ -35,21 +36,38 @@ if($report->error) $this->addError($report->errorMsg);
 ```
 
 [Up](#Up)
-<a name="Reading"></a>
-## Reading data:
+<a name="createCubeFromQuery"></a>
+## Creating a Cube from SQL:
 Assuming you have configured the platform correctly to connect a mysql server data base you can prepare cubes of data preparing some queries:
 ```
 // in the Query don't user SELECT.. start for the fields. To substitute fields user %s in {query}
-$report->query((string){cube_name},(string){query},(array){substitution values});
+$report->createCubeFromQuery((string){cube_name},(string){query},(array){substitution values});
 ```
 example:
 ```
-$report->query('cube1'
+$report->createCubeFromQuery('cube1'
     ,'*
     from  YourTable where YourField1  = "%s" and year(YourField2)  = %s 
     order by YourField1 DESC',array("value1",number2)));
 ```
 Once you have a cube, you can explore info and get results through the following methods:
+
+[Up](#Up)
+
+<a name="getCube"></a>
+## Getting data from Cube:
+Once you have created a cube you will find different methods to access the the data. :
+```
+// Return a cube optionally reduced with {conditions}
+$report->getCube((string){cube_name}[,(string){fields separated by ,}[,(array){conditions}]]);
+```
+example:
+```
+$report->getCube('cube1');
+$report->getCube('cube1','YourField1,YourField2');
+$report->getCube('cube1','YourField1,YourField2',['YourField1'=>1]);
+```
+The examples below return an array [0..n][Field1,..Fieldn] from 'cube1' created previously
 
 [Up](#Up)
 
